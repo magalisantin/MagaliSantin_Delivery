@@ -1,0 +1,200 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f5ede6;
+    text-align: left;
+    margin: none;
+}
+
+p {
+    padding-left: 2%;
+    padding-bottom: 5%;
+    padding-right: 15%;
+    color: #243676;
+}
+
+h1 {
+    color: #243676;
+    padding-top: 3%;
+    padding-left: 2%;
+    padding-bottom: 1%;
+    font-size: 500%;
+}
+
+h2 {
+    color: #243676;
+    padding-top: 10%;
+    padding-left: 2%;
+    padding-bottom: 5%;
+    text-decoration: overline;
+    font-size: 300%;
+}
+
+header {
+    width: 100vw;
+    height: 5vh;
+    background-color: #e17217;
+    padding-top: 1%;
+    padding-right: 1%;
+    display: flex;               
+    justify-content: space-between;
+}
+
+#heading {
+    font-weight: 400;
+    font-size: larger;
+    color: #f5ede6;
+}
+
+header nav a {
+    font-size: larger;
+    color: rgb(255, 189, 102);
+    text-decoration: none;
+}
+
+#button {
+    width: 8%;
+    height: auto;
+    height: 60%;
+    background-color: #e17217;
+    border-radius: 10px;
+    margin-left: 2%;
+    margin-bottom: 10%;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10px 0;
+}
+
+#button a{
+    text-decoration: none;
+    color:  rgb(255, 189, 102);
+}
+
+#button a:hover{
+    color:  #a42b35
+}
+
+@media (max-width: 768px) {
+    #button {
+        width: 20%;
+        height: 50px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+#delorean {
+    width: 300%;
+    border-radius: 25px;
+    border-color: #e17217;
+    
+
+}
+
+a:hover {
+    text-decoration: underline;
+    color:  #a42b35
+}
+
+img {
+    display: block;
+    border-radius: 25px;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.5);
+}
+
+.item img {
+    width: 70%;
+    height: auto;
+    padding: 2%;
+    margin: 0% auto;
+
+}
+
+.item {
+    width: 90%;
+    max-width: 600px;
+}
+
+#gallery1 {
+width: 100vw;
+height: 70vh;
+background-color: #243676;
+display:flex;
+align-items: center;
+justify-content: center;
+gap: 10px;
+}
+
+@media (max-width:768px){
+    #gallery1 { 
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+        padding: 20px 0;
+    }
+}
+
+#delorean {
+    width: 60%;
+    padding: 0.6%;
+    margin: 0 auto;
+
+}
+
+@media (max-width: 992px) {
+    #delorean img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        padding: 4px 10;
+    }
+
+    h1, h2, p {
+        margin-left: 3%;
+    }
+
+    #button {
+        margin-left: 5%
+    }
+}
+
+#gallery2 {
+width: 100vw;
+height: 70vh;
+background-color: #243676;
+display:flex;
+align-items: center;
+justify-content: center;
+gap: 10px;
+}
+
+@media (max-width:768px){
+    #gallery2 { 
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+        padding: 20px 0;
+    }
+}
+
+
+footer { 
+    width: 100vw; 
+    height: 7vh;
+    background-color: #e17217;
+}
+
+#foot {
+    text-decoration: none;
+    padding: 0%;
+    text-align: center;
+}
